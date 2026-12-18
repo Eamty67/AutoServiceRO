@@ -1,0 +1,40 @@
+
+name: Build AutoServiceRO APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descarcă proiectul
+        uses: actions/checkout@v4
+
+      - name: Configurează Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Configurează Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Construiește APK
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Publică APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: AutoServiceRO-APK
+          path: '**/build/outputs/apk/debug/*.apk'
+          if-no-files-found: error
