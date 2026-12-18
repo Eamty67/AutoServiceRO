@@ -1,12 +1,1 @@
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="512dp" android:height="512dp"
-    android:viewportWidth="512" android:viewportHeight="512">
-    <path android:fillColor="#782D18" android:pathData="M0,0h512v512h-512z"/>
-    <path android:fillColor="#FFC981" android:pathData="M75,240 L139,240 L190,164 L324,164 L378,240 L437,240 L437,355 L75,355z"/>
-    <path android:fillColor="#241C19" android:pathData="M139,240 L190,164 L324,164 L378,240 L338,240 L319,178 L195,178 L180,240z"/>
-    <path android:fillColor="#FFF7D7" android:pathData="M106,270h54v31h-54z M352,270h54v31h-54z"/>
-    <path android:fillColor="#121920" android:pathData="M159,368a48,48 0,1 0,96 0a48,48 0,1 0,-96 0 M353,368a48,48 0,1 0,96 0a48,48 0,1 0,-96 0"/>
-    <path android:fillColor="#FFF7D7" android:pathData="M230,108 L252,86 L330,164 L308,186z"/>
-    <path android:fillColor="#FFF7D7" android:pathData="M204,82a34,34 0,0 1,47 47l-24,-24l-23,23a34,34 0,0 1,0 -46z"/>
-    <path android:fillColor="#FFF7D7" android:pathData="M300,175l40,-40l22,22l-40,40z"/>
-</vector>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="512dp" android:height="512dp" android:viewportWidth="512" android:viewportHeight="512"><path android:fillColor="#4A1D12" android:pathData="M0,0h512v512h-512z"/><path android:fillColor="#F5A64C" android:pathData="M58,260l53,-19 57,-78q12,-17 34,-17h115q25,0 42,22l51,73 37,15q18,7 18,27v80H47v-79q0,-17 11,-24z"/><path android:fillColor="#233746" android:pathData="M180,177h138q16,0 27,16l35,52H143l37,-56z"/><path android:fillColor="#FFF0D6" android:pathData="M68,270h376v13H68z"/><path android:fillColor="#101820" android:pathData="M104,347a43,43 0,1 0,86 0a43,43 0,1 0,-86 0 M322,347a43,43 0,1 0,86 0a43,43 0,1 0,-86 0"/><path android:fillColor="#DCE8EF" android:pathData="M147,323a24,24 0,1 0,0 48a24,24 0,1 0,0 -48 M365,323a24,24 0,1 0,0 48a24,24 0,1 0,0 -48"/><path android:fillColor="#FFFFFF" android:pathData="M350,60q-45,-20 -79,16q-20,21 -10,50l-85,85l35,35l85,-85q31,10 52,-12q36,-35 16,-79l-34,34l-31,-7l-7,-31z"/></vector>
