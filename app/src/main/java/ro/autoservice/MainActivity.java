@@ -87,6 +87,7 @@ public class MainActivity extends Activity {
         root.addView(button("REVIZIE", () -> termPage(id,"Revizie")));
         root.addView(button("ASIGURARE (RCA / CASCO)", () -> termPage(id,"Asigurare")));
         root.addView(button("ROVINIETĂ", () -> termPage(id,"Rovinietă")));
+        root.addView(button("ABONAMENT PARCARE", () -> termPage(id,"Abonament parcare")));
         root.addView(button("MENTENANȚĂ / ISTORIC INTERVENȚII", () -> maintenance(id)));
         root.addView(button("ÎNAPOI LA VEHICULE", () -> home()));
     }
